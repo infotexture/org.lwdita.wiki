@@ -1,6 +1,3 @@
-Syntax reference
-================
-
 Markdown DITA uses [CommonMark] as the underlying markup language.
 
 Markdown DITA files must be UTF-8 encoded.
