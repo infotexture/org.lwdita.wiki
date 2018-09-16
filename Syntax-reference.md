@@ -132,6 +132,19 @@ and [`example`](http://docs.oasis-open.org/dita/v1.2/os/spec/langref/example.htm
 </topic>
 ~~~~
 
+## Hard line breaks 
+
+A line break that is preceded by two or more spaces is parsed as a hard line break. Because DITA doesn't have a `<br>` element for line break, hard line breaks are converted into `<?linebreak?>` processing instruction.
+
+~~~~ {.markdown}
+foo· · 
+baz
+~~~~
+
+~~~~ {.xml}
+<p>foo<?linebreak?>baz</p>
+~~~~
+
 ## Links
 
 The format of local link targets is detected based on file extension.
