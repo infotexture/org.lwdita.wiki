@@ -233,7 +233,7 @@ The following inline elements are supported:
 
 ## Lists
 
-Unordered can be marked up with either hyphen or ampersand:
+Unordered can be marked up with either hyphen or asterisk:
 
 ~~~~ {.markdown}
 *   one
