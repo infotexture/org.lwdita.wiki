@@ -57,6 +57,8 @@ title:
 </topic>
 ~~~~
 
+If the Markdown document doesn't contain level 1 header, one will be generated based on YAML metadata or from document file name.
+
 ## Topic content
 
 In LwDITA compatible documents (MDITA) the first paragraph is treated as a `shortdesc` element. In generic Markdown documents all paragraphs appear inside the `body` element.
