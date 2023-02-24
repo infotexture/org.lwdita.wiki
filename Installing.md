@@ -5,11 +5,7 @@ required extension points.
 
 # Install
 
-1.  Run the plug-in installation command:
-
-    ~~~~ {.sh}
-    dita -install https://github.com/jelovirt/dita-ot-markdown/releases/download/1.3.0/com.elovirta.dita.markdown_1.3.0.zip
-    ~~~~
+See [DITA-OT plug-in registry for `org.lwdita`](https://www.dita-ot.org/plugins#!org.lwdita) for installation.
 
 The `dita` command line tool requires no additional configuration.
 Running DITA-OT using Ant requires adding plug-in contributed JAR files
