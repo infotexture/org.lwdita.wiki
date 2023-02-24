@@ -22,7 +22,7 @@ recognize files as Markdown DITA; The `format` attribute value must be set to `h
 recognize files as HTML DITA. The file extension is not used to
 recognize format.
 
-See [Syntax reference](https://github.com/jelovirt/dita-ot-markdown/wiki/Syntax-reference) for XML and Markdown DITA correspondence.
+See [Markdown Syntax Reference](markdown-syntax-reference) for XML and Markdown DITA correspondence.
 
 # Generating Markdown output
 
