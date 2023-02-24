@@ -252,8 +252,4 @@ Tables use [MultiMarkdown] table extension format:
 Table cells may only contain inline content and column spans; block content and row spans are not supported by MDITA.
 
 [CommonMark]: http://commonmark.org/ "CommonMark"
-[header_attributes]: http://pandoc.org/MANUAL.html#extension-header_attributes "header_attributes"
-[pandoc_title_block]: http://pandoc.org/MANUAL.html#extension-pandoc_title_block "pandoc_title_block"
-[pandoc_metadata_block]: http://pandoc.org/MANUAL.html#extension-yaml_metadata_block "pandoc_metadata_block"
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ "MultiMarkdown"
-[YAML]: http://www.yaml.org/ "YAML"
