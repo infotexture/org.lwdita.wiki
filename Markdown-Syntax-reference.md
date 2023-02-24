@@ -21,14 +21,14 @@ Each header level will generate a topic and associated title:
 </topic>
 ~~~~
 
-Pandoc [header_attributes] can be used to define `id` or `outputclass` attributes:
+Pandoc [header_attributes] or PHP Markdown Extra [special Attributes] can be used to define `id` or `outputclass` attributes:
 
 ~~~~ {.markdown}
-# Topic title {#carrot .juice}
+# Topic title {#carrot .juice audience=novice}
 ~~~~
 
 ~~~~ {.xml}
-<topic id="carrot" outputclass="juice">
+<topic id="carrot" outputclass="juice" audience="novice">
   <title>Topic title</title>
 ~~~~
 
@@ -417,6 +417,7 @@ workflow: review
 
 [CommonMark]: http://commonmark.org/ "CommonMark"
 [header_attributes]: http://pandoc.org/MANUAL.html#extension-header_attributes "header_attributes"
+[special Attributes]: https://michelf.ca/projects/php-markdown/extra/#spe-attr
 [pandoc_title_block]: http://pandoc.org/MANUAL.html#extension-pandoc_title_block "pandoc_title_block"
 [pandoc_metadata_block]: http://pandoc.org/MANUAL.html#extension-yaml_metadata_block "pandoc_metadata_block"
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ "MultiMarkdown"
