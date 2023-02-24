@@ -18,8 +18,8 @@ A more lenient document parsing should use `@format` value `markdown` or `md`.
 </map>
 ~~~~
 
-The `format` attribute value must be set to `mdita`, `markdown`, or `md` in order to
-recognize files as Markdown DITA; The `format` attribute value must be set to `hdita` in order to
+The `@format` attribute value must be set to `mdita`, `markdown`, or `md` in order to
+recognize files as Markdown DITA; The `@format` attribute value must be set to `hdita` in order to
 recognize files as HTML DITA. The file extension is not used to
 recognize format.
 
