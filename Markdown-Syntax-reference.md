@@ -61,7 +61,7 @@ If the Markdown document doesn't contain level 1 header, one will be generated b
 
 ## Topic content
 
-In LwDITA compatible documents (MDITA) the first paragraph is treated as a `shortdesc` element. In generic Markdown documents all paragraphs appear inside the `body` element.
+In Markdown document all paragraphs appear inside the `body` element.
 
 ## Specialization types
 
