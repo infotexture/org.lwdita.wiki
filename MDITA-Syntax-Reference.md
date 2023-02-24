@@ -29,6 +29,24 @@ The ID is generated from title contents.
 
 The first paragraph is treated as a `shortdesc` element.
 
+~~~~ {.markdown}
+# Topic title
+
+First paragraph.
+
+Second paragraph.
+~~~~
+
+~~~~ {.xml}
+<topic id="topic_title">
+  <title>Topic title</title>
+  <shortdesc>First paragraph.</shortdesc>
+  <body>
+    <p>Second paragraph.</p>
+  </body>
+</topic>
+~~~~
+
 ## Hard line breaks 
 
 A line break that is preceded by two or more spaces is parsed as a hard line break. Because DITA doesn't have a `<br>` element for line break, hard line breaks are converted into `<?linebreak?>` processing instruction.
