@@ -1,6 +1,7 @@
 # Using Markdown and HTML files as input
 
-Markdown DITA and HTML DITA topics can only be used by linking to them in map files. The LwDITA compatible documents should use `@format` value `mdita` and `hdita`.
+Markdown DITA and HTML DITA topics can only be used by linking to them in map files. The LwDITA compatible documents
+should use `@format` value `mdita` and `hdita`.
 
 ~~~~ {.xml}
 <map>
@@ -22,14 +23,20 @@ recognize files as Markdown DITA; The `format` attribute value must be set to `h
 recognize files as HTML DITA. The file extension is not used to
 recognize format.
 
-See [Markdown Syntax Reference](markdown-syntax-reference) for XML and Markdown DITA correspondence.
+See [Markdown Syntax Reference](Markdown-Syntax-reference) for XML and Markdown DITA correspondence.
 
 # Generating Markdown output
 
-The DITA-OT Markdown plug-in extends the DITA Open Toolkit with additional output formats _(transformation types)_ that can be used to publish DITA content as Markdown.
+The DITA-OT Markdown plug-in extends the DITA Open Toolkit with additional output formats _(transformation types)_ that
+can be used to publish DITA content as Markdown.
 
 * To publish Markdown DITA files, use the `markdown` transtype.
 
-* To generate [GitHub Flavored Markdown](https://help.github.com/categories/writing-on-github/) files, use the `markdown_github` transtype.
+* To generate [GitHub Flavored Markdown] files, use the `markdown_github` transtype.
 
-* To publish GitHub Flavored Markdown and generate a  `SUMMARY.md` table of contents file for publication via [GitBook](https://www.gitbook.com), use the `markdown_gitbook` transtype.
+* To publish GitHub Flavored Markdown and generate a  `SUMMARY.md` table of contents file for publication via [GitBook],
+  use the `markdown_gitbook` transtype.
+
+[GitHub Flavored Markdown]: https://help.github.com/categories/writing-on-github/
+
+[GitBook]: https://www.gitbook.com
