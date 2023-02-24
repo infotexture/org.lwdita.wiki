@@ -63,6 +63,24 @@ If the Markdown document doesn't contain level 1 header, one will be generated b
 
 In Markdown document all paragraphs appear inside the `body` element.
 
+~~~~ {.markdown}
+# Topic title
+
+First paragraph.
+
+Second paragraph.
+~~~~
+
+~~~~ {.xml}
+<topic id="topic_title">
+  <title>Topic title</title>
+  <body>
+    <p>First paragraph.</p>
+    <p>Second paragraph.</p>
+  </body>
+</topic>
+~~~~
+
 ## Specialization types
 
 The following class values in [header_attributes] have a special meaning on level 1 headers:
