@@ -4,20 +4,22 @@ MDITA files must be UTF-8 encoded.
 
 ## Titles and document structure
 
-Each header level will generate a topic and associated title:
+The first header level will generate a topic and the second header level a section:
 
 ~~~~ {.markdown}
 # Topic title
 
-## Nested topic title
+## Section title
 ~~~~
 
 ~~~~ {.xml}
 <topic id="topic_title">
   <title>Topic title</title>
-  <topic id="nested_topic_title">
-    <title>Nested topic title</title>
-  </topic>
+  <body>
+    <section>
+      <title>Section title</title>
+    </section>
+  </body>
 </topic>
 ~~~~
 
