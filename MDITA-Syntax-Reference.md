@@ -249,7 +249,7 @@ Tables use [MultiMarkdown] table extension format:
 </table>
 ~~~~
 
-Table cells may only contain inline content and column spans; block content and row spans are not supported by MDITA.
+Table cells may only contain inline content.
 
 [CommonMark]: http://commonmark.org/ "CommonMark"
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ "MultiMarkdown"
