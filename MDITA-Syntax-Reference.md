@@ -6,13 +6,13 @@ MDITA files must be UTF-8 encoded.
 
 The first header level will generate a topic and the second header level a section:
 
-~~~~ {.markdown}
+```markdown
 # Topic title
 
 ## Section title
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <topic id="topic_title">
   <title>Topic title</title>
   <body>
@@ -21,7 +21,7 @@ The first header level will generate a topic and the second header level a secti
     </section>
   </body>
 </topic>
-~~~~
+```
 
 The ID is generated from title contents.
 
@@ -29,15 +29,15 @@ The ID is generated from title contents.
 
 The first paragraph is treated as a `shortdesc` element.
 
-~~~~ {.markdown}
+```markdown
 # Topic title
 
 First paragraph.
 
 Second paragraph.
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <topic id="topic_title">
   <title>Topic title</title>
   <shortdesc>First paragraph.</shortdesc>
@@ -45,63 +45,61 @@ Second paragraph.
     <p>Second paragraph.</p>
   </body>
 </topic>
-~~~~
+```
 
-## Hard line breaks 
+## Hard line breaks
 
 A line break that is preceded by two or more spaces is parsed as a hard line break. Because DITA doesn't have a `<br>` element for line break, hard line breaks are converted into `<?linebreak?>` processing instruction.
 
-~~~~ {.markdown}
-foo· · 
+```markdown
+foo· ·
 baz
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <p>foo<?linebreak?>baz</p>
-~~~~
+```
 
 ## Links
 
-The format of local link targets is detected based on file extension.
-The following extensions are treated as DITA files:
+The format of local link targets is detected based on file extension. The following extensions are treated as DITA files:
 
-|extension  |format    |
-|-----------|----------|
-|`.dita`    |`dita`    |
-|`.xml`     |`dita`    |
-|`.md`      |`markdown`|
-|`.markdown`|`markdown`|
+| extension   | format     |
+| ----------- | ---------- |
+| `.dita`     | `dita`     |
+| `.xml`      | `dita`     |
+| `.md`       | `markdown` |
+| `.markdown` | `markdown` |
 
-All other link targets use `format` from file extension and are treated
-as non-DITA files. Absolute links targets are treated as external scope links:
+All other link targets use `format` from file extension and are treated as non-DITA files. Absolute links targets are treated as external scope links:
 
-~~~~ {.markdown}
+```markdown
 [Markdown](test.md)
 [DITA](test.dita)
 [HTML](test.html)
 [External](http://www.example.com/test.html)
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <xref href="test.md">Markdown</xref>
 <xref href="test.dita">DITA</xref>
 <xref href="test.html" format="html">HTML</xref>
 <xref href="http://www.example.com/test.html" format="html" scope="external">External</xref>
-~~~~
+```
 
 ## Images
 
 Images used in inline content will result in inline placement. If a block level image contains a title, it will be treated as an image wrapped in figure:
 
-~~~~ {.markdown}
+```markdown
 An inline ![Alt](test.jpg).
 
 ![Alt](test.jpg)
 
 ![Alt](test.jpg "Title")
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <p>An inline <image href="test.jpg"><alt>Alt</alt></image>.</p>
 <image href="test.jpg" placement="break">
   <alt>Alt</alt>
@@ -112,52 +110,52 @@ An inline ![Alt](test.jpg).
     <alt>Alt</alt>
   </image>
 </fig>
-~~~~
+```
 
 ## Key references
 
 Key reference can be used with [shortcut reference links](http://spec.commonmark.org/0.18/#shortcut-reference-link):
 
-~~~~ {.markdown}
+```markdown
 [key]
 ![image-key]
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <xref keyref="key"/>
 <image keyref="image-key"/>
-~~~~
+```
 
 ## Inline
 
 The following inline elements are supported:
 
-~~~~ {.markdown}
+```markdown
 **bold**
 *italic*
 `code`
 ~~strikethrough~~
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <b>bold</b>
 <i>italic</i>
 <codeph>code</codeph>
 <ph status="deleted">strikethrough</ph>
-~~~~
+```
 
 ## Lists
 
 Unordered can be marked up with either hyphen or asterisk:
 
-~~~~ {.markdown}
+```markdown
 *   one
 *   two
     -   three
     -   four
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <ul>
   <li>one</li>
   <li>two
@@ -167,19 +165,18 @@ Unordered can be marked up with either hyphen or asterisk:
     </ul>
   </li>
 </ul>
-~~~~
+```
 
-Ordered can be marked up with either number or number sign, followed by
-a period:
+Ordered can be marked up with either number or number sign, followed by a period:
 
-~~~~ {.markdown}
+```markdown
 1.  one
 2.  two
     #.  three
     #.  four
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <ol>
   <li>one</li>
   <li>two
@@ -189,23 +186,23 @@ a period:
     </ul>
   </li>
 </ul>
-~~~~
+```
 
 Definition lists use the [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/#def-list) format:
 
-~~~~ {.markdown}
+```markdown
 Term
 :   Definition.
-~~~~
+```
 
-~~~~ {.xml}
+```xml
 <dl>
   <delentry>
     <dt>Term</dt>
     <dd>Defintion.</dd>
   </delentry>
 </dl>
-~~~~
+```
 
 Each definition entry must have only one term and contain only inline content.
 
@@ -213,14 +210,14 @@ Each definition entry must have only one term and contain only inline content.
 
 Tables use [MultiMarkdown] table extension format:
 
-~~~~ {.markdown}
-| First Header | Second Header | Third Header |  
-| ------------ | :-----------: | -----------: |  
-| Content      | *Long Cell*   |              |  
-| Content      | **Cell**      | Cell         |  
-~~~~
+```markdown
+| First Header | Second Header | Third Header |
+| ------------ | :-----------: | -----------: |
+| Content      | *Long Cell*   |              |
+| Content      | **Cell**      | Cell         |
+```
 
-~~~~ {.xml}
+```xml
 <table>
   <tgroup cols="3">
     <colspec colname="col1"/>
@@ -247,9 +244,9 @@ Tables use [MultiMarkdown] table extension format:
     </tbody>
   </tgroup>
 </table>
-~~~~
+```
 
 Table cells may only contain inline content.
 
-[CommonMark]: http://commonmark.org/ "CommonMark"
-[MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ "MultiMarkdown"
+[CommonMark]: http://commonmark.org/ 'CommonMark'
+[MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
