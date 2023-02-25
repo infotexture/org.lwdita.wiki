@@ -213,7 +213,7 @@ Tables use [MultiMarkdown] table extension format:
 ```markdown
 | First Header | Second Header | Third Header |
 | ------------ | :-----------: | -----------: |
-| Content      | *Long Cell*   |              |
+| Content      | *Cell*        | Cell         |
 | Content      | **Cell**      | Cell         |
 ```
 
@@ -233,8 +233,8 @@ Tables use [MultiMarkdown] table extension format:
     <tbody>
       <row>
         <entry>Content </entry>
-        <entry><i>Long Cell</i></entry>
-        <entry></entry>
+        <entry><i>Cell</i></entry>
+        <entry>Cell </entry>
       </row>
       <row>
         <entry>Content </entry>
