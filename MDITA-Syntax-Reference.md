@@ -213,8 +213,8 @@ Tables use [MultiMarkdown] table extension format:
 ```markdown
 | First Header | Second Header | Third Header |
 | ------------ | :-----------: | -----------: |
-| Content      | *Cell*        | Cell         |
-| Content      | **Cell**      | Cell         |
+| Content      |    *Cell*     |         Cell |
+| Content      |   **Cell**    |         Cell |
 ```
 
 ```xml

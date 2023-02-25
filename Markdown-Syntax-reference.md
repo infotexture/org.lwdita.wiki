@@ -294,8 +294,8 @@ Tables use [MultiMarkdown] table extension format:
 ```markdown
 | First Header | Second Header | Third Header |
 | ------------ | :-----------: | -----------: |
-| Content      | *Long Cell*                 ||
-| Content      | **Cell**      | Cell         |
+| Content      |          *Long Cell*        ||
+| Content      |   **Cell**    |         Cell |
 ```
 
 ```xml
