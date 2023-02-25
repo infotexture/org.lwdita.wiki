@@ -248,5 +248,64 @@ Tables use [MultiMarkdown] table extension format:
 
 Table cells may only contain inline content.
 
+## Metadata
+
+[YAML] metadata block as defined in Pandoc [pandoc_metadata_block] can be used to specify different metadata elements. The supported elements are:
+
+- `author`
+- `source`
+- `publisher`
+- `permissions`
+- `audience`
+- `category`
+- `keyword`
+- `resourceid`
+
+Unrecognized keys are output using `data` element.
+
+```markdown
+---
+author:
+  - Author One
+  - Author Two
+source: Source
+publisher: Publisher
+permissions: Permissions
+audience: Audience
+category: Category
+keyword:
+  - Keyword1
+  - Keyword2
+resourceid:
+  - Resourceid1
+  - Resourceid2
+workflow: review
+---
+
+# Sample with YAML header
+```
+
+```xml
+<title>Sample with YAML header</title>
+<prolog>
+  <author>Author One</author>
+  <author>Author Two</author>
+  <source>Source</source>
+  <publisher>Publisher</publisher>
+  <permissions view="Permissions"/>
+  <metadata>
+    <audience audience="Audience"/>
+    <category>Category</category>
+    <keywords>
+      <keyword>Keyword1</keyword>
+      <keyword>Keyword2</keyword>
+    </keywords>
+  </metadata>
+  <resourceid appid="Resourceid1"/>
+  <resourceid appid="Resourceid2"/>
+  <data name="workflow" value="review"/>
+</prolog>
+```
+
 [CommonMark]: https://commonmark.org/ 'CommonMark'
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
