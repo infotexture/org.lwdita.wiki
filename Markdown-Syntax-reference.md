@@ -34,29 +34,6 @@ Pandoc [header_attributes] or PHP Markdown Extra [special Attributes] can be use
 
 If topic ID is not defined using header_attributes, the ID is generated from title contents.
 
-Pandoc [pandoc_title_block] extension can be used to group multiple level 1 headers under a common
-title:
-
-~~~~ {.markdown}
-% Common title
-
-# Topic title
-
-# Second title
-~~~~
-
-~~~~ {.xml}
-<topic id="common_title">
-  <title>Common title</title>
-  <topic id="topic_title">
-    <title>Topic title</title>
-  </topic>
-  <topic id="second_title">
-    <title>Second title</title>
-  </topic>
-</topic>
-~~~~
-
 If the Markdown document doesn't contain level 1 header, one will be generated based on YAML metadata or from document file name.
 
 ## Topic content
