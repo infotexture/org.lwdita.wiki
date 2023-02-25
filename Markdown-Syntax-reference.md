@@ -1,4 +1,22 @@
-Markdown DITA uses [CommonMark] as the underlying markup language.
+[Markdown] is a lightweight markup language that allows you to write using an easy-to-read plain text format and convert to structurally valid markup as necessary.
+
+In addition to the [MDITA](./MDITA-Syntax-Reference.md) format for [Lightweight DITA][LwDITA], the Markdown parser included in the `org.lwdita` plug-in also supports additional constructs to represent DITA content in Markdown as described in this syntax reference.
+
+Thw _Markdown DITA_ format uses [CommonMark] as the underlying markup language.
+
+To add a Markdown topic to a DITA publication, create a topic reference in your map and set the `@format` attribute to `markdown` so the toolkit will recognize the source file as Markdown and convert it to DITA:
+
+```xml
+<map>
+  <topicref href="markdown-dita-topic.md" format="markdown"/>
+</map>
+```
+
+In this case, the first paragraph in the topic will be treated as a body paragraph, and each heading level will generate a nested topic.
+
+> **Note**
+>
+> Setting the `@format` attribute to `markdown` triggers more lenient parsing than the stricter approach that is applied to `mdita` documents. 
 
 Markdown DITA files must be UTF-8 encoded.
 
@@ -387,7 +405,9 @@ workflow: review
 </prolog>
 ```
 
+[Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
+[LwDITA]: https://docs.oasis-open.org/dita/LwDITA/v1.0/cn01/LwDITA-v1.0-cn01.html
 [header_attributes]: https://pandoc.org/MANUAL.html#extension-header_attributes 'header_attributes'
 [special Attributes]: https://michelf.ca/projects/php-markdown/extra/#spe-attr
 [pandoc_title_block]: https://pandoc.org/MANUAL.html#extension-pandoc_title_block 'pandoc_title_block'

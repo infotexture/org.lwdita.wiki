@@ -1,4 +1,24 @@
-MDITA uses [CommonMark] as the underlying markup language.
+MDITA is the [Lightweight DITA][LwDITA] authoring format based on [Markdown]. 
+
+It is designed for users who want to write structured content with the minimum of overhead, but who also want to take advantage of the reuse mechanisms associated with the DITA standard and the multi-channel publishing afforded by standard DITA tooling.
+
+The _MDITA_ format uses [CommonMark] as the underlying markup language.
+
+The MDITA parser included in the `org.lwdita` plug-in provides preliminary support for the MDITA _“Extended profile”_ and additional Markdown constructs as described in this syntax reference.
+
+To apply LwDITA-specific processing to Markdown topics, set the `@format` attribute to `mdita`:
+
+```xml
+<map>
+  <topicref href="mdita-topic.md" format="mdita"/>
+</map>
+```
+
+In this case, the first paragraph in the topic will be treated as a short description, and tables will be converted to DITA `<simpletable>` elements.
+
+> **Note**
+>
+> Setting the `@format` attribute to `mdita` triggers stricter parsing than the more lenient approach that is applied to `markdown` documents. 
 
 MDITA files must be UTF-8 encoded.
 
@@ -307,5 +327,7 @@ workflow: review
 </prolog>
 ```
 
+[LwDITA]: https://docs.oasis-open.org/dita/LwDITA/v1.0/cn01/LwDITA-v1.0-cn01.html
+[Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
