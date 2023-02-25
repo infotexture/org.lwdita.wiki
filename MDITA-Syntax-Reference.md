@@ -114,7 +114,7 @@ An inline ![Alt](test.jpg).
 
 ## Key references
 
-Key reference can be used with [shortcut reference links](http://spec.commonmark.org/0.18/#shortcut-reference-link):
+Key reference can be used with [shortcut reference links](https://spec.commonmark.org/0.18/#shortcut-reference-link):
 
 ```markdown
 [key]
@@ -188,7 +188,7 @@ Ordered can be marked up with either number or number sign, followed by a period
 </ul>
 ```
 
-Definition lists use the [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/#def-list) format:
+Definition lists use the [PHP Markdown Extra](https://michelf.com/projects/php-markdown/extra/#def-list) format:
 
 ```markdown
 Term
@@ -248,5 +248,5 @@ Tables use [MultiMarkdown] table extension format:
 
 Table cells may only contain inline content.
 
-[CommonMark]: http://commonmark.org/ 'CommonMark'
-[MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
+[CommonMark]: https://commonmark.org/ 'CommonMark'
+[MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'

@@ -104,7 +104,7 @@ The following class values in [header_attributes] have a special meaning on head
 - `section`
 - `example`
 
-They are used to generate [`section`](http://docs.oasis-open.org/dita/v1.2/os/spec/langref/section.html) and [`example`](http://docs.oasis-open.org/dita/v1.2/os/spec/langref/example.html) elements:
+They are used to generate [`section`](https://docs.oasis-open.org/dita/v1.2/os/spec/langref/section.html) and [`example`](https://docs.oasis-open.org/dita/v1.2/os/spec/langref/example.html) elements:
 
 ```markdown
 # Topic title
@@ -195,7 +195,7 @@ An inline ![Alt](test.jpg).
 
 ## Key references
 
-Key reference can be used with [shortcut reference links](http://spec.commonmark.org/0.18/#shortcut-reference-link):
+Key reference can be used with [shortcut reference links](https://spec.commonmark.org/0.18/#shortcut-reference-link):
 
 ```markdown
 [key]
@@ -269,7 +269,7 @@ Ordered can be marked up with either number or number sign, followed by a period
 </ul>
 ```
 
-Definition lists use the [PHP Markdown Extra](http://michelf.com/projects/php-markdown/extra/#def-list) format:
+Definition lists use the [PHP Markdown Extra](https://michelf.com/projects/php-markdown/extra/#def-list) format:
 
 ```markdown
 Term
@@ -387,10 +387,10 @@ workflow: review
 </prolog>
 ```
 
-[CommonMark]: http://commonmark.org/ 'CommonMark'
-[header_attributes]: http://pandoc.org/MANUAL.html#extension-header_attributes 'header_attributes'
+[CommonMark]: https://commonmark.org/ 'CommonMark'
+[header_attributes]: https://pandoc.org/MANUAL.html#extension-header_attributes 'header_attributes'
 [special Attributes]: https://michelf.ca/projects/php-markdown/extra/#spe-attr
-[pandoc_title_block]: http://pandoc.org/MANUAL.html#extension-pandoc_title_block 'pandoc_title_block'
-[pandoc_metadata_block]: http://pandoc.org/MANUAL.html#extension-yaml_metadata_block 'pandoc_metadata_block'
-[MultiMarkdown]: http://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
-[YAML]: http://www.yaml.org/ 'YAML'
+[pandoc_title_block]: https://pandoc.org/MANUAL.html#extension-pandoc_title_block 'pandoc_title_block'
+[pandoc_metadata_block]: https://pandoc.org/MANUAL.html#extension-yaml_metadata_block 'pandoc_metadata_block'
+[MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
+[YAML]: https://www.yaml.org/ 'YAML'
