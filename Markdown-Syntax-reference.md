@@ -164,25 +164,25 @@ Tables use [MultiMarkdown] table extension format:
 ```xml
 <table>
   <tgroup cols="3">
-    <colspec colname="col1"/>
-    <colspec colname="col2" align="center"/>
-    <colspec colname="col3" align="right"/>
+    <colspec colname="col1" colnum="1"/>
+    <colspec colname="col2" colnum="2"/>
+    <colspec colname="col3" colnum="3"/>
     <thead>
       <row>
-        <entry>First Header </entry>
-        <entry>Second Header </entry>
-        <entry>Third Header </entry>
+        <entry colname="col1">First Header</entry>
+        <entry align="center" colname="col2">Second Header</entry>
+        <entry align="right" colname="col3">Third Header</entry>
       </row>
     </thead>
     <tbody>
       <row>
-        <entry>Content </entry>
-        <entry namest="col2" nameend="col3"><i>Long Cell</i></entry>
+        <entry colname="col1">Content</entry>
+        <entry align="center" namest="col2" nameend="col3" colname="col2"><i>Long Cell</i></entry>
       </row>
       <row>
-        <entry>Content </entry>
-        <entry><b>Cell</b></entry>
-        <entry>Cell </entry>
+        <entry colname="col1">Content</entry>
+        <entry align="center" colname="col2"><b>Cell</b></entry>
+        <entry align="right" colname="col3">Cell</entry>
       </row>
     </tbody>
   </tgroup>
