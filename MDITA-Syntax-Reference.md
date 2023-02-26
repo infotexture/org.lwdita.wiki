@@ -71,6 +71,48 @@ Second paragraph.
 </topic>
 ```
 
+### Tables
+
+Tables use [MultiMarkdown] table extension format:
+
+```markdown
+| First Header | Second Header | Third Header |
+| ------------ | :-----------: | -----------: |
+| Content      |    *Cell*     |         Cell |
+| Content      |   **Cell**    |         Cell |
+```
+
+```xml
+<table>
+  <tgroup cols="3">
+    <colspec colname="col1"/>
+    <colspec colname="col2" align="center"/>
+    <colspec colname="col3" align="right"/>
+    <thead>
+      <row>
+        <entry>First Header </entry>
+        <entry>Second Header </entry>
+        <entry>Third Header </entry>
+      </row>
+    </thead>
+    <tbody>
+      <row>
+        <entry>Content </entry>
+        <entry><i>Cell</i></entry>
+        <entry>Cell </entry>
+      </row>
+      <row>
+        <entry>Content </entry>
+        <entry><b>Cell</b></entry>
+        <entry>Cell </entry>
+      </row>
+    </tbody>
+  </tgroup>
+</table>
+```
+
+Table cells may only contain inline content.
+
 ## Common Markdown Syntax
 
 The following common Markdown constructs are processed in the same way for both `mdita` and `markdown` topics.
@@ -233,48 +275,6 @@ Term
 ```
 
 Each definition entry must have only one term and contain only inline content.
-
-### Tables
-
-Tables use [MultiMarkdown] table extension format:
-
-```markdown
-| First Header | Second Header | Third Header |
-| ------------ | :-----------: | -----------: |
-| Content      |    *Cell*     |         Cell |
-| Content      |   **Cell**    |         Cell |
-```
-
-```xml
-<table>
-  <tgroup cols="3">
-    <colspec colname="col1"/>
-    <colspec colname="col2" align="center"/>
-    <colspec colname="col3" align="right"/>
-    <thead>
-      <row>
-        <entry>First Header </entry>
-        <entry>Second Header </entry>
-        <entry>Third Header </entry>
-      </row>
-    </thead>
-    <tbody>
-      <row>
-        <entry>Content </entry>
-        <entry><i>Cell</i></entry>
-        <entry>Cell </entry>
-      </row>
-      <row>
-        <entry>Content </entry>
-        <entry><b>Cell</b></entry>
-        <entry>Cell </entry>
-      </row>
-    </tbody>
-  </tgroup>
-</table>
-```
-
-Table cells may only contain inline content.
 
 ### Metadata
 

@@ -150,6 +150,47 @@ They are used to generate [`section`](https://docs.oasis-open.org/dita/v1.2/os/s
 </topic>
 ```
 
+### Tables
+
+Tables use [MultiMarkdown] table extension format:
+
+```markdown
+| First Header | Second Header | Third Header |
+| ------------ | :-----------: | -----------: |
+| Content      |          *Long Cell*        ||
+| Content      |   **Cell**    |         Cell |
+```
+
+```xml
+<table>
+  <tgroup cols="3">
+    <colspec colname="col1"/>
+    <colspec colname="col2" align="center"/>
+    <colspec colname="col3" align="right"/>
+    <thead>
+      <row>
+        <entry>First Header </entry>
+        <entry>Second Header </entry>
+        <entry>Third Header </entry>
+      </row>
+    </thead>
+    <tbody>
+      <row>
+        <entry>Content </entry>
+        <entry namest="col2" nameend="col3"><i>Long Cell</i></entry>
+      </row>
+      <row>
+        <entry>Content </entry>
+        <entry><b>Cell</b></entry>
+        <entry>Cell </entry>
+      </row>
+    </tbody>
+  </tgroup>
+</table>
+```
+
+Table cells may only contain inline content and column spans; block content and row spans are not supported by Markdown DITA.
+
 ## Common Markdown Syntax
 
 The following common Markdown constructs are processed in the same way for both `mdita` and `markdown` topics.
@@ -312,47 +353,6 @@ Term
 ```
 
 Each definition entry must have only one term and contain only inline content.
-
-### Tables
-
-Tables use [MultiMarkdown] table extension format:
-
-```markdown
-| First Header | Second Header | Third Header |
-| ------------ | :-----------: | -----------: |
-| Content      |          *Long Cell*        ||
-| Content      |   **Cell**    |         Cell |
-```
-
-```xml
-<table>
-  <tgroup cols="3">
-    <colspec colname="col1"/>
-    <colspec colname="col2" align="center"/>
-    <colspec colname="col3" align="right"/>
-    <thead>
-      <row>
-        <entry>First Header </entry>
-        <entry>Second Header </entry>
-        <entry>Third Header </entry>
-      </row>
-    </thead>
-    <tbody>
-      <row>
-        <entry>Content </entry>
-        <entry namest="col2" nameend="col3"><i>Long Cell</i></entry>
-      </row>
-      <row>
-        <entry>Content </entry>
-        <entry><b>Cell</b></entry>
-        <entry>Cell </entry>
-      </row>
-    </tbody>
-  </tgroup>
-</table>
-```
-
-Table cells may only contain inline content and column spans; block content and row spans are not supported by Markdown DITA.
 
 ### Metadata
 
