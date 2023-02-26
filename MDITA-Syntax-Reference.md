@@ -82,33 +82,38 @@ Tables use [MultiMarkdown] table extension format:
 | Content      |   **Cell**    |         Cell |
 ```
 
+MultiMarkdown tables are converted to DITA `<simpletable>` elements.
+
+> **Note**  
+> Cell alignment information is not preserved, as the `@align` attribute is are not available for `<simpletable>` elements.
+
 ```xml
-<table>
-  <tgroup cols="3">
-    <colspec colname="col1"/>
-    <colspec colname="col2" align="center"/>
-    <colspec colname="col3" align="right"/>
-    <thead>
-      <row>
-        <entry>First Header </entry>
-        <entry>Second Header </entry>
-        <entry>Third Header </entry>
-      </row>
-    </thead>
-    <tbody>
-      <row>
-        <entry>Content </entry>
-        <entry><i>Cell</i></entry>
-        <entry>Cell </entry>
-      </row>
-      <row>
-        <entry>Content </entry>
-        <entry><b>Cell</b></entry>
-        <entry>Cell </entry>
-      </row>
-    </tbody>
-  </tgroup>
-</table>
+<simpletable>
+  <sthead>
+    <stentry>
+      <p>First Header</p></stentry>
+    <stentry>
+      <p>Second Header</p></stentry>
+    <stentry>
+      <p>Third Header</p></stentry>
+  </sthead>
+  <strow>
+    <stentry>
+      <p>Content</p></stentry>
+    <stentry>
+      <p><i>Cell</i></p></stentry>
+    <stentry>
+      <p>Cell</p></stentry>
+  </strow>
+  <strow>
+    <stentry>
+      <p>Content</p></stentry>
+    <stentry>
+      <p><b>Cell</b></p></stentry>
+    <stentry>
+      <p>Cell</p></stentry>
+  </strow>
+</simpletable>
 ```
 
 Table cells may only contain inline content.
