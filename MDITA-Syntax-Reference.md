@@ -16,13 +16,17 @@ To apply LwDITA-specific processing to Markdown topics, set the `@format` attrib
 
 In this case, the first paragraph in the topic will be treated as a short description, and tables will be converted to DITA `<simpletable>` elements.
 
+## MDITA Syntax
+
+The MDITA parser processes topics according to the MDITA _“Extended profile”_ proposed for LwDITA.
+
 > **Note**
 >
 > Setting the `@format` attribute to `mdita` triggers stricter parsing than the more lenient approach that is applied to `markdown` documents. 
 
 MDITA files must be UTF-8 encoded.
 
-## Titles and document structure
+### Titles and document structure
 
 The first header level will generate a topic and the second header level a section:
 
@@ -45,7 +49,7 @@ The first header level will generate a topic and the second header level a secti
 
 The ID is generated from title contents.
 
-## Topic content
+### Topic content
 
 The first paragraph is treated as a `shortdesc` element.
 
@@ -67,7 +71,11 @@ Second paragraph.
 </topic>
 ```
 
-## Hard line breaks
+## Common Markdown Syntax
+
+The following common Markdown constructs are processed in the same way for both `mdita` and `markdown` topics.
+
+### Hard line breaks
 
 A line break that is preceded by two or more spaces is parsed as a hard line break. Because DITA doesn't have a `<br>` element for line break, hard line breaks are converted into `<?linebreak?>` processing instruction.
 
@@ -80,7 +88,7 @@ baz
 <p>foo<?linebreak?>baz</p>
 ```
 
-## Links
+### Links
 
 The format of local link targets is detected based on file extension. The following extensions are treated as DITA files:
 
@@ -107,7 +115,7 @@ All other link targets use `format` from file extension and are treated as non-D
 <xref href="http://www.example.com/test.html" format="html" scope="external">External</xref>
 ```
 
-## Images
+### Images
 
 Images used in inline content will result in inline placement. If a block level image contains a title, it will be treated as an image wrapped in figure:
 
@@ -132,7 +140,7 @@ An inline ![Alt](test.jpg).
 </fig>
 ```
 
-## Key references
+### Key references
 
 Key reference can be used with [shortcut reference links](https://spec.commonmark.org/0.18/#shortcut-reference-link):
 
@@ -146,7 +154,7 @@ Key reference can be used with [shortcut reference links](https://spec.commonmar
 <image keyref="image-key"/>
 ```
 
-## Inline
+### Inline
 
 The following inline elements are supported:
 
@@ -164,7 +172,7 @@ The following inline elements are supported:
 <ph status="deleted">strikethrough</ph>
 ```
 
-## Lists
+### Lists
 
 Unordered can be marked up with either hyphen or asterisk:
 
@@ -226,7 +234,7 @@ Term
 
 Each definition entry must have only one term and contain only inline content.
 
-## Tables
+### Tables
 
 Tables use [MultiMarkdown] table extension format:
 
@@ -268,7 +276,7 @@ Tables use [MultiMarkdown] table extension format:
 
 Table cells may only contain inline content.
 
-## Metadata
+### Metadata
 
 [YAML] metadata block as defined in Pandoc [pandoc_metadata_block] can be used to specify different metadata elements. The supported elements are:
 
