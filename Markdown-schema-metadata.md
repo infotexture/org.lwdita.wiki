@@ -12,7 +12,7 @@ Shortdesc content.
 Body content.
 ```
 
-The `$schema` value is URI that is mapped to a parser configuration. If the URI specifies e.g. an XML Schema or RELAX NG schema, no validation will take space. The URI is simply an identifier to parser configuration.
+The `$schema` value is URI that is mapped to a parser configuration. If the URI specifies e.g. an XML Schema or RELAX NG schema, validation may take place but the URI may also simply be an identifier for parser configuration.
 
 The `$schema` key must be the first key in the YAML header.
 
@@ -45,10 +45,9 @@ Custom schema configurations are defined using Java [`ServiceLoader`](https://do
 * `isSupportedSchema(URI)` — check whether schema URI is supported by this provider.
 * `createMarkdownParser(URI)` — create `MarkdownParser` instance for given schema. We suggest returning a configured `MarkdownParserImpl` instance.
 
-
 ### Example
 
-Example customization for `urn:acme:dita:custom.xsd` schema.
+Example customization for `urn:acme:dita:custom` schema.
 
 `src/main/java/com/acme/AcmeSchemaProvider.java`:
 ```java
@@ -106,4 +105,4 @@ public class AcmeSchemaProvider implements SchemaProvider {
 com.acme.AcmeSchemaProvider
 ```
 
-Packaging the code into a plug-in follows [Adding a Java library to the classpath](https://www.dita-ot.org/dev/topics/plugin-javalib.html) documentation.
+Packaging the code into a DITA-OT plug-in follows [Adding a Java library to the classpath](https://www.dita-ot.org/dev/topics/plugin-javalib.html) documentation.
