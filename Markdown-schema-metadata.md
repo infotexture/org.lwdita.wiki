@@ -43,9 +43,8 @@ The `$schema` key must be the first key in the YAML header.
 Custom schema configurations are defined using Java [`ServiceLoader`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/ServiceLoader.html). Service type `com.elovirta.dita.markdown.SchemaProvider` has two methods:
 
 * `isSupportedSchema(URI)` — check whether schema URI is supported by this provider.
-* `createMarkdownParser(URI)` — create `MarkdownParser` instance for  given schema.
+* `createMarkdownParser(URI)` — create `MarkdownParser` instance for given schema. We suggest returning a configured `MarkdownParserImpl` instance.
 
-The custom `MarkdownParser` class should extend the default implementation `MarkdownParserImpl`.
 
 ### Example
 
